@@ -1,0 +1,20 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and model artifacts (too large for GitHub)
+data/*
+!data/.gitkeep
+models/*.pth
+models/*.pt
+outputs/*
+!outputs/.gitkeep
+
+# Local database
+*.db
+*.sqlite3
+
+.DS_Store

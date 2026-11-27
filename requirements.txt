@@ -1,0 +1,28 @@
+# Core ML (torch and torchvision are installed separately, with CUDA)
+numpy
+pandas
+scikit-learn
+pillow
+opencv-python-headless
+pydicom
+matplotlib
+plotly
+tqdm
+
+# Explainability (Grad-CAM)
+grad-cam
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+sqlalchemy
+httpx
+
+# Frontend
+streamlit
+requests
+
+# Testing
+pytest
