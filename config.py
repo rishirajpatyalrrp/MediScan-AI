@@ -11,7 +11,7 @@ DB_PATH = BASE_DIR / "mediscan.db"
 # ---- Model / image settings ----
 IMAGE_SIZE = 224
 MODEL_VERSION = "v0.1-dev"
-CLASS_NAMES = ["Normal", "Pneumonia"]
+CLASS_NAMES = ["No Pneumonia Pattern", "Pneumonia Pattern"]
 
 # ---- Training defaults (finalised in Phase 3) ----
 RANDOM_SEED = 42
