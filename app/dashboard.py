@@ -11,6 +11,10 @@ inject_css()
 
 pages = [
     st.Page("pages/home.py", title="Home", icon=":material/home:", default=True),
+    st.Page("pages/analysis.py", title="Image Analysis", icon=":material/biotech:"),
+    st.Page("pages/history.py", title="History", icon=":material/history:"),
+    st.Page("pages/performance.py", title="Model Performance", icon=":material/monitoring:"),
+    st.Page("pages/about.py", title="About", icon=":material/info:"),
 ]
 
 st.sidebar.markdown("### MediScan AI")

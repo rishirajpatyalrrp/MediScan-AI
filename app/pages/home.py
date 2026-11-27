@@ -40,6 +40,6 @@ if history:
         }
         for h in history[:5]
     ]
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
 else:
     st.caption("No analyses yet. Open Image Analysis to run one.")
